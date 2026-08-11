@@ -1,0 +1,48 @@
+{
+    "name": "hotchand/cf7-agencyzoom",
+    "description": "Sends Contact Form 7 submissions to AgencyZoom CRM via their native Webhook Lead Integration (with optional Zapier routing).",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Hotchand"
+        }
+    ],
+    "keywords": [
+        "wordpress",
+        "wordpress-plugin",
+        "contact-form-7",
+        "agencyzoom",
+        "crm",
+        "webhook"
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.7",
+        "wp-coding-standards/wpcs": "^3.0",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "phpcompatibility/phpcompatibility-wp": "^2.1",
+        "yoast/phpunit-polyfills": "^1.1",
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload": {
+        "classmap": [
+            "includes/"
+        ]
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "lint": "phpcs --standard=WordPress-Extra --extensions=php --ignore=vendor .",
+        "lint:fix": "phpcbf --standard=WordPress-Extra --extensions=php --ignore=vendor .",
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
